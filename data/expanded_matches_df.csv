@@ -1,0 +1,491 @@
+,objectId,ra,raErr,dec,decErr,tract,patch,r_psfMag,r_psfMagErr,g_psfMag,g_psfMagErr,u_psfMag,u_psfMagErr,r_psfFlux,r_psfFluxErr,g_psfFlux,g_psfFluxErr,u_psfFlux,u_psfFluxErr,refband,refExtendedness,g-r,u-g,g-r_err,u-g_err,diaObjectId,nDiaSources,r_scienceFluxMean,r_psfFluxSigma,Simbad_Source,Simbad_Type,Simbad_Hue,nSources,nGoodSources,query,nu,ng,nr,ni,nz,ny,nGoodu,nGoodg,nGoodr,nGoodi,nGoodz,nGoody,avg_u_mag,avg_g_mag,avg_r_mag,avg_i_mag
+0,740341929631308874,8.574757264938057,1.6504e-07,-44.15814201014052,1.63659e-07,2876,33,19.945,0.00114241,19.9185,0.000794711,20.8856,0.00650334,38194.3,40.188,39137.1,28.6466,16060.1,96.1969,i,0.0,-0.026498795,0.96709824,0.0013916416,0.006551717,7.403419296312852e+17,427.0,37265.23046875,4789.6279296875,Gaia DR3 4980327871807319936,RR*,Gaia,748,726,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 740341929631308874",54,139,124,226,131,74,54,133,118,219,129,73,20.892506,20.045523,19.956598,19.94162
+1,740350244687993728,10.198189720844736,2.72673e-08,-43.830173971128055,2.82735e-08,2877,54,16.1958,0.000178194,16.0706,0.000135176,17.0607,0.000852524,1.20697e+06,198.092,1.35439e+06,168.623,544165.0,427.281,z,0.0,-0.12520027,0.99009895,0.00022366414,0.0008631742,7.403502446879704e+17,577.0,1228642.25,238404.01344006206,CRTS J004047.5-434949,RR*,CRTS,737,681,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 740350244687993728",49,138,123,215,141,71,43,121,119,198,134,66,17.220356,16.191862,16.162344,15.977001
+2,741565960950932559,9.8273942051273,2.04816e-08,-42.475756046878246,1.96768e-08,3054,45,15.9742,0.000180734,16.0211,0.000146982,17.3079,0.000854635,1.48016e+06,246.39,1.41758e+06,191.906,433343.0,341.105,i,0.0,0.04689884,1.2868004,0.00023295598,0.00086718204,7.415659609509069e+17,394.0,1484973.125,375067.0546755561,CRTS J003918.5-422834,RR*,CRTS,568,544,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 741565960950932559",46,110,93,156,109,54,45,108,85,145,107,54,17.085875,16.114561,16.043163,15.940368
+3,743563979737021617,224.708769413886,5.22831e-07,-41.266733187493436,5.21742e-07,3345,20,19.1847,0.000570204,19.39,0.000492559,20.3943,0.00241512,76936.4,40.4052,63677.4,28.8881,25251.9,56.1705,u,0.0,0.20529938,1.0043011,0.00075348985,0.0024648365,7.435639797370061e+17,439.0,71510.28125,12261.839475117024,Gaia DR3 6197025998628878720,RR*,Gaia,577,563,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 743563979737021617",101,159,106,114,69,28,96,155,105,113,66,28,20.640139,19.512144,19.241102,19.088177
+4,743565491565505698,224.3330212683013,1.72539e-07,-41.01680379966615,1.68803e-07,3345,42,17.247,0.000181092,17.4541,0.000153473,18.5556,0.000734576,458345.0,76.4483,378748.0,53.5374,137327.0,92.9116,y,0.0,0.20709991,1.1014996,0.0002373779,0.00075043715,7.435654915654944e+17,622.0,451527.5,102598.32154699108,CRTS J145719.8-410100,RR*,CRTS,687,673,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 743565491565505698",121,189,119,142,80,36,118,184,117,141,79,34,18.38841,17.501772,17.277836,17.165997
+5,743566178760270920,224.2477554221398,4.08547e-08,-40.89116025460812,4.14942e-08,3345,52,16.8048,0.000140636,17.0603,0.000122486,18.0648,0.00061457,688775.0,89.2176,544376.0,61.4133,215821.0,122.163,z,0.0,0.2555008,1.0044994,0.00018649746,0.0006266571,7.435661787602618e+17,540.0,701534.4375,128573.18028630686,CRTS J145659.3-405328,RR*,CRTS,726,711,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 743566178760270920",125,211,128,143,85,34,124,206,125,141,81,34,18.028366,17.046774,16.80437,16.703142
+6,743566316199227416,223.88288104419476,2.412e-07,-40.83194958952552,2.36894e-07,3345,54,17.4804,0.000208791,17.6374,0.000172044,18.6429,0.000789166,369695.0,71.0937,319925.0,50.6947,126714.0,92.1017,y,0.0,0.15699959,1.0055008,0.00027054173,0.0008077018,7.435663161992154e+17,374.0,330795.28125,36274.01557257431,Gaia DR3 6101177653026227200,EB*,Gaia,643,613,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 743566316199227416",118,171,119,129,76,30,113,167,106,127,71,29,18.628164,17.688042,17.464153,17.479017
+7,743569133697771508,223.680373513559,1.30747e-06,-40.19999448766401,1.323e-06,3345,95,20.7387,0.00133951,20.8277,0.00099547,21.8441,0.00556847,18387.2,22.685,16940.0,15.5316,6642.92,34.0699,u,0.0,0.088998795,1.0164013,0.0016689061,0.00565675,7.435691336977614e+17,355.0,15407.5869140625,2890.6057361716917,N/A,N/A,N/A,831,799,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 743569133697771508",137,226,164,153,103,48,130,214,161,149,98,47,21.9123,20.881239,20.809565,20.898954
+8,743569271136725813,223.31928831678601,9.10445e-08,-40.19111800251257,8.99298e-08,3345,97,16.1744,0.000110862,16.3585,0.00010375,17.3567,0.000444926,1.23099e+06,125.693,1.03899e+06,99.2833,414306.0,169.779,y,0.0,0.1840992,0.9982014,0.0001518369,0.00045686236,7.435692711367148e+17,444.0,1288155.375,156897.68669508933,CRTS J145316.7-401125,RR*,CRTS,630,601,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 743569271136725813",106,175,129,112,81,27,103,169,122,101,79,27,17.35682,16.310621,16.136707,16.079796
+9,743570782965220919,224.76033350501862,1.95613e-07,-41.415348768807505,1.98167e-07,3346,19,17.356,0.000221248,17.5598,0.000205605,18.5552,0.000862805,414554.0,84.4765,343624.0,65.0719,137375.0,109.168,u,0.0,0.2037983,0.9954014,0.00030203327,0.00088696444,7.435707829652035e+17,355.0,405030.8125,29884.936374128767,N/A,N/A,N/A,487,466,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 743570782965220919",90,138,87,95,54,23,86,129,83,92,53,23,18.54537,17.582397,17.38457,17.378407
+10,743574425097484353,226.34554462601938,1.09752e-07,-40.44897486819161,1.0724e-07,3346,72,16.5418,0.000101475,16.8305,9.49587e-05,17.8319,0.000464628,877591.0,82.0217,672691.0,58.8337,267457.0,114.455,u,0.0,0.2887001,1.0014,0.000138976,0.0004742324,7.435744250974702e+17,757.0,849136.375,101826.40206998267,Gaia DR3 6004983377878362880,RR*,Gaia,983,957,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 743574425097484353",164,287,179,191,113,49,161,279,175,185,109,48,17.896755,16.898111,16.573858,16.526129
+11,743574837414347751,224.91653926318,2.75821e-08,-40.53217607194065,2.76868e-08,3346,78,17.1856,0.000135075,17.4461,0.00011856,18.4067,0.000640104,485030.0,60.3419,381568.0,41.6664,157510.0,92.861,i,0.0,0.26049995,0.9605999,0.00017972682,0.0006509912,7.435748374143306e+17,692.0,442487.5625,31124.20872516211,N/A,N/A,N/A,1027,1005,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 743574837414347751",160,296,192,200,123,56,158,293,187,194,119,54,18.408888,17.455484,17.220337,17.174204
+12,743579579058236212,227.17470336129324,2.30679e-07,-40.97672085621932,2.37991e-07,3347,47,17.0922,0.000248966,17.0885,0.00017008,18.1877,0.000882908,528605.0,121.213,530402.0,83.087,192723.0,156.72,y,0.0,-0.0037002563,1.0992012,0.00030151499,0.00089914055,7.435795790582257e+17,320.0,509352.6875,85452.01152652864,N/A,N/A,N/A,403,377,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 743579579058236212",72,128,72,77,35,19,70,119,65,73,31,19,18.159874,17.179686,17.13279,17.113836
+13,743581709362015826,226.79956729862474,3.98179e-07,-40.49793930924828,3.91677e-07,3347,78,18.5731,0.000332506,18.7788,0.000279472,19.9194,0.00167833,135134.0,41.3846,111809.0,28.7799,39105.3,60.4489,u,0.0,0.20569992,1.1406002,0.00043435566,0.0017014395,7.435817093620042e+17,343.0,136691.796875,31214.929687931315,Gaia DR3 6005340027660537088,RR?,Gaia,771,752,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 743581709362015826",128,207,146,154,93,43,125,201,140,151,92,43,19.902258,18.740091,18.564293,18.337185
+14,743582259117829457,227.4490309202073,3.02028e-07,-40.33834824009234,2.99042e-07,3347,86,17.8696,0.000261988,18.0755,0.000221378,19.2227,0.0012199,258320.0,62.3324,213704.0,43.5736,74288.3,83.4682,u,0.0,0.20590019,1.1471996,0.0003429955,0.0012398242,7.43582259117818e+17,479.0,251826.453125,36175.77649433199,Gaia DR3 6005311646515163776,RR*,Gaia,618,604,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 743582259117829457",96,185,113,118,71,35,94,181,112,113,69,35,19.200327,18.14411,17.842367,17.715794
+15,744851920170007570,223.3223470101473,9.55726e-07,-39.10110199307118,9.29126e-07,3532,62,20.1024,0.000807385,20.1726,0.000653661,21.1887,0.00402105,33038.5,24.5684,30969.9,18.6452,12148.5,44.9923,u,0.0,0.07019997,1.0160999,0.0010388182,0.004073833,7.448519201699924e+17,608.0,32006.759765625,6143.628318885339,N/A,N/A,N/A,807,785,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744851920170007570",118,205,173,162,109,40,114,200,169,159,105,38,21.332975,20.278107,20.164164,20.134504
+16,744852676084247156,223.13823390202464,4.68806e-07,-39.01609525481457,4.84903e-07,3532,73,18.3994,0.000325957,18.5737,0.000299229,19.6202,0.00149985,158582.0,47.6089,135061.0,37.2228,51512.1,71.1594,y,0.0,0.17429924,1.0464993,0.00044247706,0.0015294077,7.448526760842364e+17,592.0,151336.375,28960.829428291323,CRTS J145233.1-390057,RR*,CRTS,681,659,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744852676084247156",103,174,135,139,94,36,99,170,129,134,93,34,19.713182,18.637245,18.454693,18.384483
+17,744853157120586470,223.72824657503924,1.31789e-07,-38.799215588481914,1.36161e-07,3532,80,17.419,0.000138218,17.5607,0.000130262,18.7001,0.000693017,391188.0,49.7997,343328.0,41.1911,120217.0,76.7335,y,0.0,0.14169884,1.1394005,0.00018992736,0.000705153,7.448531571205737e+17,972.0,377566.53125,150490.88988322203,CRTS J145454.7-384758,RR*,CRTS,1068,1008,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744853157120586470",157,286,221,203,144,57,147,275,202,186,141,57,18.647089,17.721148,17.459606,17.358866
+18,744855699741227822,224.30924850499,5.1156e-08,-39.94379037836134,5.05621e-08,3533,17,16.1624,7.75222e-05,16.3603,6.87532e-05,17.3996,0.000327711,1.24466e+06,88.8697,1.03728e+06,65.6846,398252.0,120.205,y,0.0,0.19790077,1.039299,0.00010361802,0.00033484548,7.448556997412133e+17,900.0,1173984.25,213334.4282553285,CRTS J225417.0-182814,RR*,CRTS,1329,1238,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744855699741227822",221,364,257,264,155,68,215,337,245,223,150,68,17.321,16.427961,16.206661,16.036589
+19,744856043338609207,225.3017140636154,1.0696e-07,-39.804320865115294,1.02447e-07,3533,22,17.3756,0.000117795,17.4953,9.8347e-05,18.4678,0.000464261,407174.0,44.1755,364662.0,33.0315,148898.0,63.6688,u,0.0,0.11969948,0.97249985,0.00015345291,0.0004745634,7.448560433385965e+17,928.0,407612.40625,33286.34776070772,CRTS J150112.4-394814,EB*,CRTS,1591,1527,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744856043338609207",254,424,317,316,195,85,239,412,305,301,186,84,18.453583,17.507782,17.35691,17.3659
+20,744856867972331680,224.82632241754274,7.22985e-07,-39.61812483067845,7.06204e-07,3533,34,20.2293,0.00061691,20.4597,0.000509892,21.4885,0.00301889,29395.1,16.7022,23775.1,11.1655,9216.88,25.6276,u,0.0,0.23040009,1.028801,0.0008003548,0.0030616478,7.448568679723173e+17,1091.0,28468.251953125,5651.732080986555,N/A,N/A,N/A,1691,1653,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744856867972331680",267,464,341,327,202,90,262,454,331,322,197,87,21.41084,20.503523,20.25344,20.142311
+21,744858173642388963,225.00896569107468,3.30432e-08,-39.299236282889254,3.38259e-08,3533,53,15.6959,6.45915e-05,15.9522,4.91656e-05,16.9253,0.000209338,1.91264e+06,113.785,1.51054e+06,68.4019,616420.0,118.851,y,0.0,0.25629997,0.97310066,8.1174614e-05,0.00021503407,7.44858173642376e+17,1076.0,2340163.5,166647.09253035826,CRTS J150002.2-391756,dS*,CRTS,1752,1453,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744858173642388963",281,469,348,343,216,95,276,434,256,224,170,93,16.918457,15.939202,15.543638,15.417209
+22,744860578824076156,224.11808369447127,3.9828e-07,-38.782357596069836,4.10876e-07,3533,88,18.6349,0.000254944,18.7119,0.000211966,19.7131,0.00107432,127658.0,29.9756,118912.0,23.2149,47290.9,46.7936,y,0.0,0.07700157,1.0011997,0.00033155095,0.0010950312,7.44860578824061e+17,960.0,125327.515625,13768.55569444411,Gaia DR3 6198299404892803328,EB*,Gaia,1325,1293,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744860578824076156",209,350,274,253,167,72,202,344,269,244,163,71,19.699545,18.732456,18.642778,18.717293
+23,744860922421455399,225.1490978119016,4.77929e-08,-38.680506256172436,4.9589e-08,3533,93,16.0291,6.36779e-05,16.1558,5.25042e-05,17.2065,0.000251004,1.40724e+06,82.5337,1.25227e+06,60.5574,475756.0,109.987,y,0.0,0.12669945,1.0506992,8.253221e-05,0.00025643656,7.448609224214447e+17,1002.0,1466631.625,164010.9845995924,CRTS J150035.8-384050,RR*,CRTS,1687,1577,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744860922421455399",258,448,343,331,216,91,254,426,315,283,209,90,17.20797,16.161072,16.02148,15.996867
+24,744861747055177988,226.4538536079297,1.19381e-07,-40.14788654477207,1.13236e-07,3534,5,17.0696,0.0001227,17.3042,0.000112716,18.3203,0.000509742,539707.0,60.993,434817.0,45.1408,170556.0,80.0742,u,0.0,0.23460007,1.0160999,0.00016661389,0.0005220554,7.448617470551658e+17,617.0,564977.0625,35446.88863951253,N/A,N/A,N/A,1176,1120,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744861747055177988",194,318,239,226,137,62,179,313,220,213,135,60,18.259893,17.362955,16.99574,16.903006
+25,744862434249944139,226.52119411348878,1.03323e-07,-40.0163647343241,1.00967e-07,3534,15,16.9892,0.000118308,17.1266,9.70425e-05,18.11,0.000446586,581177.0,63.3283,512097.0,45.7709,207022.0,85.1522,u,0.0,0.13739967,0.98340034,0.00015301644,0.000457008,7.44862434249933e+17,766.0,590034.0625,69601.51438542244,CRTS J150605.0-400058,RR*,CRTS,1188,1161,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744862434249944139",193,323,242,232,134,64,190,312,238,225,132,64,18.105663,17.190014,16.983736,16.968723
+26,744862709127846463,225.7922759064314,2.25237e-08,-40.0799993462021,2.28996e-08,3534,19,16.1698,7.23685e-05,16.2028,5.89448e-05,17.1586,0.000266236,1.23623e+06,82.3992,1.19912e+06,65.1003,497239.0,121.929,z,0.0,0.033000946,0.9557991,9.333643e-05,0.00027268313,7.448627091278406e+17,931.0,1296892.0,140460.55597628586,CRTS J150310.2-400446,RR*,CRTS,1409,1324,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744862709127846463",229,386,278,283,163,70,225,374,253,245,158,69,17.149553,16.226412,16.14045,16.152365
+27,744862915286279459,227.17499004082615,5.32107e-08,-39.86131985192976,5.45117e-08,3534,22,17.6546,0.000172156,17.8643,0.000155861,18.9321,0.000740394,314888.0,49.9292,259588.0,37.2645,97089.0,66.2077,z,0.0,0.20969963,1.0678005,0.00023222905,0.00075662136,7.448629152862702e+17,794.0,311679.1875,52305.25911688503,CRTS J150841.9-395140,RR*,CRTS,975,932,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744862915286279459",164,265,184,196,111,55,158,248,169,193,110,54,18.909529,17.921185,17.679857,17.48778
+28,744863808639479892,226.51161751794876,4.56137e-08,-39.668777517122315,4.69489e-08,3534,35,17.4615,0.000144013,17.6784,0.000119317,18.6766,0.000601966,376178.0,49.8966,308059.0,33.8541,122850.0,68.112,z,0.0,0.21689987,0.99819946,0.0001870195,0.00061367714,7.448638086394676e+17,642.0,421792.375,43605.142139433265,Gaia DR3 6197545071195664896,RR*,Gaia,1254,1228,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744863808639479892",196,349,259,243,143,64,190,341,254,239,140,64,18.663572,17.66799,17.408566,17.235632
+29,744864564553724942,226.41393855478398,6.33615e-08,-39.48419898594049,6.06814e-08,3534,46,16.039,6.8437e-05,16.179,5.71514e-05,17.1526,0.000269969,1.39445e+06,87.896,1.22572e+06,64.52,499978.0,124.32,u,0.0,0.1400013,0.9735985,8.916224e-05,0.00027595207,7.448645645537117e+17,1169.0,1498980.25,160156.12331995767,CRTS J150539.3-392903,EB*,CRTS,1357,1248,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744864564553724942",212,371,263,269,167,75,209,360,224,227,155,73,17.15444,16.120415,15.9227495,15.934767
+30,744865045590056509,226.98462858595204,1.48521e-07,-39.40908819739349,1.55977e-07,3534,53,17.4981,0.000143834,17.6336,0.000131816,18.6218,0.000577564,363702.0,48.1818,321029.0,38.9753,129200.0,68.7286,y,0.0,0.13549995,0.98819923,0.00019509916,0.0005924151,7.448650455900492e+17,1017.0,331629.0,98257.48802303198,CRTS J150756.2-392433,RR*,CRTS,1107,1090,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744865045590056509",178,295,224,216,129,65,175,291,221,212,127,64,18.675922,17.784983,17.616623,17.518946
+31,744866282540644964,227.46630599537994,2.09631e-07,-38.957170382429965,2.0519e-07,3534,71,17.9646,0.000215755,18.1246,0.000193844,19.1135,0.000880004,236680.0,47.0325,204250.0,36.4662,82152.3,66.5855,u,0.0,0.15999985,0.98890114,0.00029004432,0.00090110075,7.448662825406303e+17,641.0,234134.484375,33836.45667287268,CRTS J150951.9-385725,RR*,CRTS,881,852,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 744866282540644964",138,222,184,181,105,51,137,216,174,178,98,49,19.052435,18.111925,17.941679,17.870064
+32,746167898149499522,224.36866512049608,3.5116e-06,-38.50360008145442,3.55382e-06,3724,12,21.246,0.00157552,21.4499,0.00120342,22.4048,0.00685754,11523.8,16.7223,9550.97,10.5862,3963.59,25.0342,y,0.0,0.20389938,0.95490074,0.0019825445,0.006962333,7.461678981494872e+17,464.0,11785.1494140625,1033.125986426617,N/A,N/A,N/A,1393,1351,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 746167898149499522",210,359,284,280,185,75,201,347,277,271,181,74,22.463112,21.488043,21.267912,21.202358
+33,746167966868978632,224.18521802450954,9.16168e-08,-38.45253804469474,8.91012e-08,3724,13,16.409,8.62697e-05,16.7074,8.13762e-05,17.7244,0.00039307,991707.0,78.7984,753459.0,56.4719,295290.0,106.904,u,0.0,0.29839897,1.0170002,0.00011859404,0.00040140518,7.461679668689637e+17,907.0,979503.5625,78514.13443594465,CRTS J145644.3-382711,RR*,CRTS,1246,1191,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 746167966868978632",196,329,254,241,163,63,187,324,246,216,157,61,17.743841,16.742863,16.421812,16.330872
+34,746168035588449469,223.92129214997414,1.6994e-07,-38.56369060921961,1.74579e-07,3724,14,17.5348,0.000155405,17.7001,0.000136325,18.6869,0.000638515,351615.0,50.3279,301968.0,37.915,121687.0,71.5634,y,0.0,0.16530037,0.98679924,0.00020672499,0.0006529057,7.461680355884402e+17,886.0,345965.6875,31245.900318442815,Gaia DR3 6198318027871291648,EB*,Gaia,1118,1088,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 746168035588449469",179,294,226,214,148,57,176,282,222,208,144,56,18.707651,17.749855,17.556217,17.523617
+35,746169203819559058,224.50733836934822,1.14909e-07,-38.14611811132919,1.18542e-07,3724,31,17.3092,0.000139215,17.6028,0.000124219,18.664,0.000632574,432830.0,55.4981,330273.0,37.7864,124278.0,72.407,y,0.0,0.29360008,1.0611992,0.00018657754,0.00064465514,7.461692038195448e+17,923.0,444437.6875,87151.67089921568,CRTS J145801.7-380845,RR*,CRTS,1155,1119,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 746169203819559058",171,299,232,236,146,71,167,288,223,229,141,71,18.59528,17.554922,17.290043,17.175608
+36,746171196684379849,224.75777626212448,1.26311e-07,-37.73001468206763,1.3471e-07,3724,60,17.2699,0.000146701,17.4823,0.000135532,18.4657,0.000630158,448804.0,60.6407,369047.0,46.068,149179.0,86.5831,y,0.0,0.21240044,0.98340034,0.00019972507,0.0006445681,7.461711966843702e+17,792.0,458873.3125,71395.83647573956,CRTS J145901.8-374348,RR*,CRTS,926,908,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 746171196684379849",140,241,195,175,121,54,137,237,192,172,118,52,18.399294,17.482454,17.253313,17.245504
+37,746171334123334220,224.29815851971037,1.23528e-07,-37.718589657512375,1.30397e-07,3724,62,16.7145,0.000136933,16.6819,0.000100111,17.6843,0.000521514,748487.0,94.3992,771320.0,71.12,306385.0,147.167,y,0.0,-0.032600403,1.0023994,0.00016962564,0.0005310358,7.461713341233234e+17,607.0,680720.1875,219647.82045184544,CRTS J145711.5-374307,RR*,CRTS,791,747,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 746171334123334220",117,214,162,152,103,43,112,201,153,141,98,42,17.833105,16.958235,16.80272,16.846354
+38,746172845951822277,224.02270094315813,3.09281e-07,-37.3441005199043,3.30514e-07,3724,84,17.9315,0.000350343,18.1308,0.000264239,19.1706,0.00154129,244007.0,78.7357,203082.0,49.4247,77940.2,110.643,y,0.0,0.19930077,1.0398006,0.0004388194,0.0015637765,7.461728459518118e+17,396.0,232011.25,71369.14034737967,CRTS J145605.4-372039,RR*,CRTS,430,418,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 746172845951822277",56,114,83,86,66,25,55,109,83,83,64,24,19.163277,18.160713,17.88031,17.856365
+39,746177862473624457,225.19863914769826,6.09709e-08,-37.890440405023696,6.59048e-08,3725,57,15.9983,8.16258e-05,16.2963,7.55847e-05,17.2553,0.000307826,1.44766e+06,108.835,1.10024e+06,76.5942,454855.0,128.96,y,0.0,0.2980013,0.95899963,0.000111246656,0.00031696988,7.461778624736147e+17,536.0,1404247.0,266386.3554983458,Gaia DR3 6198701452489968896,RR*,Gaia,1082,1008,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 746177862473624457",175,275,219,212,139,62,168,261,201,181,136,61,17.293304,16.338186,16.049847,16.022934
+40,746177931193101029,224.93534347583275,8.23363e-08,-37.85853940320573,8.47129e-08,3725,58,16.7464,0.000109008,16.8834,9.27551e-05,17.9093,0.000485347,726854.0,72.9764,640689.0,54.7344,249043.0,111.328,y,0.0,0.13699913,1.0258999,0.0001431302,0.00049413077,7.461779311930904e+17,961.0,721939.125,125097.95816228716,CRTS J145944.3-375130,EB*,CRTS,1058,1024,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 746177931193101029",164,273,215,208,137,61,160,266,208,203,129,58,17.868973,16.895111,16.746681,16.620539
+41,746181298447464431,227.12809547941254,1.1169e-06,-38.661068728309886,1.08844e-06,3726,7,20.4831,0.0009898,20.572,0.000790791,21.5648,0.0047974,23267.4,21.2115,21437.8,15.6141,8591.5,37.9622,u,0.0,0.08889961,0.99279976,0.0012669074,0.004862139,7.461812984474502e+17,380.0,20382.89453125,3084.2417742745647,N/A,N/A,N/A,931,900,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 746181298447464431",138,246,193,187,110,57,134,235,187,180,109,55,21.543005,20.594349,20.530579,20.604326
+42,746181985642230177,226.95455259488756,3.16837e-07,-38.51209138371574,3.42988e-07,3726,17,18.3094,0.000231551,18.5061,0.000218395,19.5715,0.0011359,172285.0,36.7426,143732.0,28.9116,53878.0,56.3673,y,0.0,0.19669914,1.0654011,0.00031829585,0.0011567045,7.461819856422176e+17,705.0,171996.171875,38264.3218886885,CRTS J150748.8-383044,RR*,CRTS,924,907,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 746181985642230177",142,237,198,184,112,51,139,232,196,181,110,49,19.629578,18.58716,18.324974,18.329062
+43,746185352896589935,227.17800585405806,1.09616e-07,-37.70358992769433,1.21472e-07,3726,66,16.5915,0.000128898,16.837,0.000131882,17.7911,0.000554797,838329.0,99.5263,668679.0,81.2232,277681.0,141.891,y,0.0,0.24550056,0.95409966,0.00018441137,0.0005702566,7.46185352896578e+17,386.0,831083.75,68249.27624868923,CRTS J150842.6-374213,EB*,CRTS,543,527,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 746185352896589935",98,130,125,98,65,27,94,127,123,92,65,26,17.82242,16.859093,16.612371,16.518845
+44,747515006051954577,224.7382123918101,1.29296e-07,-37.07807976448272,1.35323e-07,3920,15,16.5143,0.000150346,16.6933,0.000139759,17.6718,0.000666263,900099.0,124.64,763298.0,98.2537,309956.0,190.205,y,0.0,0.17900085,0.97850037,0.00020527175,0.0006807635,7.475150060519425e+17,313.0,897974.3125,50060.641481415994,CRTS J145857.0-370441,RR*,CRTS,439,428,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 747515006051954577",64,110,101,81,57,26,64,106,100,77,56,25,17.684101,16.696947,16.512524,16.449257
+45,794816477315223957,186.48975415562202,7.69742e-08,8.03574365678977,8.11369e-08,10803,42,18.7786,0.000262157,18.8055,0.000266306,19.7897,0.00161757,111832.0,27.0025,109095.0,26.7586,44068.7,65.6551,i,0.0,0.026899338,0.9841995,0.0003736913,0.0016393448,7.948164773152031e+17,539.0,101343.984375,30079.458984375,CRTS J122557.5+080206,RR*,CRTS,583,579,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 794816477315223957",124,148,203,108,0,0,122,148,202,107,0,0,19.922571,19.014559,18.89975,18.7477
+46,794817164509992723,186.3571650961656,3.16912e-08,8.22189700173203,3.39436e-08,10803,52,17.0847,0.000112071,17.2258,0.000122635,18.2077,0.000673485,532246.0,54.939,467400.0,52.7931,189200.0,117.361,i,0.0,0.14109993,0.98190117,0.00016613022,0.0006845593,7.948171645099704e+17,509.0,503025.6875,92459.22927932027,LINEAR 3945265,RR*,LINEAR,576,565,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 794817164509992723",123,148,197,108,0,0,122,146,190,107,0,0,18.284586,17.189798,17.1538,17.030865
+47,794818607619003131,186.18902454347486,2.42198e-08,8.552478219146616,2.56101e-08,10803,73,16.3498,8.9391e-05,16.6179,9.98272e-05,17.5817,0.000507497,1.04729e+06,86.2255,818146.0,75.2238,336768.0,157.413,i,0.0,0.26810074,0.9637985,0.00013400083,0.0005172221,7.948186076189819e+17,371.0,1017430.625,129264.5535004342,V* EH Vir,RR*,V*,514,495,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 794818607619003131",109,136,173,96,0,0,109,128,164,94,0,0,17.645412,16.674393,16.372234,16.225794
+48,794821974873370722,187.86666052888745,1.67604e-07,7.814678239864817,1.74667e-07,10804,22,19.7444,0.000498847,19.7631,0.00049612,20.7377,0.00301559,45944.3,21.1093,45160.9,20.636,18404.8,51.1185,i,0.0,0.018699646,0.97459984,0.0007035506,0.0030561278,7.94821974873342e+17,332.0,44091.421875,3460.2240679600377,N/A,N/A,N/A,532,518,"SELECT vis.ra, vis.dec,
+            fsodo.objectId, fsodo.visit, fsodo.band, 
+            fsodo.psfDiffFlux, fsodo.psfDiffFluxErr, 
+            fsodo.psfFlux as psfFlux, fsodo.psfFluxErr, 
+            vis.expMidptMJD, 
+            pixelFlags_bad, pixelFlags_saturated, pixelFlags_saturatedCenter,
+            pixelFlags_suspect, pixelFlags_suspectCenter
+            FROM dp2.ForcedSource as fsodo
+            JOIN dp2.Visit as vis ON vis.visit = fsodo.visit
+            WHERE fsodo.objectId = 794821974873370722",115,131,185,101,0,0,113,126,179,100,0,0,20.53356,19.792904,19.738054,19.754545
