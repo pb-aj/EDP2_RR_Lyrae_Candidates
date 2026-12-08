@@ -6,11 +6,7 @@ Repository to store light curves and data associated with the research note:
 The structure of this repository is as follows:
 
 - data (folder): contains the DP2 data extracted for the 49 matches in the research note.
-  - cc_pycycle.csv: top period fits for each objects along with other info from pycycle
   - edp2_rr_lyrae_candidates.csv: csv version of table from research note
-  - expanded_matches_df.csv: data from EDP2 object table for each match
-  - expanded_sources_df.csv: data from EDP2 ForcedSource table for each match (I recommend grouping by objectId when working with this)
-  - ptp_matches_df.csv: peak to peak values across multiple bands using EDP2 data for each match
 - dp2_RRL_matches (folder): contains the following results for each match...
   - days (folder): plots of the PSF Flux data for each match across each band (ignore difference image flux panel)
   - lomb (folder: plots of the phase curve for each match across each band according to the Lomb–Scargle periodogram fit
