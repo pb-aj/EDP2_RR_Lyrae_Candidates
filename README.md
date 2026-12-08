@@ -7,11 +7,12 @@ The structure of this repository is as follows:
 
 - data (folder): contains the DP2 data extracted for the 49 matches in the research note.
   - edp2_rr_lyrae_candidates.csv: csv version of table from research note
+  - cc_pycycle.csv: fit results for top match of pycycle finder
 - dp2_RRL_matches (folder): contains the following results for each match...
   - days (folder): plots of the PSF Flux data for each match across each band (ignore difference image flux panel)
-  - lomb (folder: plots of the phase curve for each match across each band according to the Lomb–Scargle periodogram fit
   - pycycle_fit (folder): plots of the phase curve for each match across each band according to the pycycle fit
   - info_table.png: table containing important information on specific match
+    - This table contains lomb fit results which have been removed from repo for simplicity.  I can share those if requested.
 *NOTE* The two new RRL matches are in folder of 744856867972331680 & 744851920170007570 of the dp2_RRL_matches
 - matches_CC_plot.png: image showing where each match falls in the color-color plot described in the research note
   - The polygon is an approximation of Z. Ivezic et al. 2005
