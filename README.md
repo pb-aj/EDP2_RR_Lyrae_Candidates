@@ -1,6 +1,6 @@
 # EDP2 RR Lyrae Candidates
 
-Light curves, phase-folded plots, and catalog data associated with the research note:
+Phase curves and sumamry parameters for 49 objects discussed in:
 > **"A Colorful Approach to Finding RR Lyrae Stars in the Vera C. Rubin Observatory Data Preview 2"**
 
 ## RRL Candidate Phase Curves
