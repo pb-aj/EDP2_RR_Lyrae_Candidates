@@ -3,7 +3,9 @@ Repository to store light curves and data associated with the research note:
 
 "A Colorful Approach to Finding RR Lyrae Stars in the Vera C. Rubin Observatory Data Preview 2"
 
-*NOTE* The two new RRL matches are in folders of RRab_candidate_744856867972331680 & RRc_candidate_744851920170007570 and can be found in dp2_RRL_matches with extra plots.
+The phase curves for the two RRL candidates (in the best sampled band and all bands) are present in the RRab_candidate_744856867972331680 & RRc_candidate_744851920170007570 folders respectively.  These folders also contain EDP2 information about the two candidates and additional phase curves across all bands in the 'extra_phase_curves' folder.  
+
+The phase curves of the remaining objects present in the research note can be found in the 'dp2_RRL_matches' folder (see overall structure below).
 
 The overall structure of this repository is as follows:
 
